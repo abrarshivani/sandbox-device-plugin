@@ -15,6 +15,7 @@ github.com/Djarvur/go-err113	https://github.com/Djarvur/go-err113
 github.com/GaijinEntertainment/go-exhaustruct/v3	https://github.com/GaijinEntertainment/go-exhaustruct	
 github.com/Masterminds/semver/v3	https://github.com/Masterminds/semver	
 github.com/NVIDIA/go-nvlib	https://github.com/NVIDIA/go-nvlib	
+github.com/NVIDIA/go-nvml	https://github.com/NVIDIA/go-nvml	
 github.com/OpenPeeDeeP/depguard/v2	https://github.com/OpenPeeDeeP/depguard	
 github.com/alecthomas/go-check-sumtype	https://github.com/alecthomas/go-check-sumtype	
 github.com/alexkohler/nakedret/v2	https://github.com/alexkohler/nakedret	
@@ -37,6 +38,7 @@ github.com/cespare/xxhash/v2	https://github.com/cespare/xxhash
 github.com/charithe/durationcheck	https://github.com/charithe/durationcheck	
 github.com/chavacava/garif	https://github.com/chavacava/garif	
 github.com/ckaznocha/intrange	https://github.com/ckaznocha/intrange	
+github.com/cpuguy83/go-md2man/v2	https://github.com/cpuguy83/go-md2man	
 github.com/curioswitch/go-reassign	https://github.com/curioswitch/go-reassign	
 github.com/daixiang0/gci	https://github.com/daixiang0/gci	
 github.com/davecgh/go-spew	https://github.com/davecgh/go-spew	
@@ -81,6 +83,7 @@ github.com/google/gnostic-models	https://github.com/google/gnostic-models
 github.com/google/go-cmp	https://github.com/google/go-cmp	
 github.com/google/gofuzz	https://github.com/google/gofuzz	
 github.com/google/pprof	https://github.com/google/pprof	
+github.com/google/renameio	https://github.com/google/renameio	
 github.com/google/uuid	https://github.com/google/uuid	
 github.com/gordonklaus/ineffassign	https://github.com/gordonklaus/ineffassign	
 github.com/gostaticanalysis/analysisutil	https://github.com/gostaticanalysis/analysisutil	
@@ -155,6 +158,7 @@ github.com/quasilyte/stdinfo	https://github.com/quasilyte/stdinfo
 github.com/raeperd/recvcheck	https://github.com/raeperd/recvcheck	
 github.com/rivo/uniseg	https://github.com/rivo/uniseg	
 github.com/rogpeppe/go-internal	https://github.com/rogpeppe/go-internal	
+github.com/russross/blackfriday/v2	https://github.com/russross/blackfriday	
 github.com/ryancurrah/gomodguard	https://github.com/ryancurrah/gomodguard	
 github.com/ryanrolds/sqlclosecheck	https://github.com/ryanrolds/sqlclosecheck	
 github.com/sanposhiho/wastedassign/v2	https://github.com/sanposhiho/wastedassign	
@@ -186,10 +190,12 @@ github.com/tomarrell/wrapcheck/v2	https://github.com/tomarrell/wrapcheck
 github.com/tommy-muehle/go-mnd/v2	https://github.com/tommy-muehle/go-mnd	
 github.com/ultraware/funlen	https://github.com/ultraware/funlen	
 github.com/ultraware/whitespace	https://github.com/ultraware/whitespace	
+github.com/urfave/cli/v2	https://github.com/urfave/cli	
 github.com/uudashr/gocognit	https://github.com/uudashr/gocognit	
 github.com/uudashr/iface	https://github.com/uudashr/iface	
 github.com/x448/float16	https://github.com/x448/float16	
 github.com/xen0n/gosmopolitan	https://github.com/xen0n/gosmopolitan	
+github.com/xrash/smetrics	https://github.com/xrash/smetrics	
 github.com/yagipy/maintidx	https://github.com/yagipy/maintidx	
 github.com/yeya24/promlinter	https://github.com/yeya24/promlinter	
 github.com/ykadowak/zerologlint	https://github.com/ykadowak/zerologlint	
@@ -200,6 +206,7 @@ go.uber.org/atomic	https://github.com/uber-go/atomic
 go.uber.org/automaxprocs	https://github.com/uber-go/automaxprocs	
 go.uber.org/multierr	https://github.com/uber-go/multierr	
 go.uber.org/zap	https://github.com/uber-go/zap	
+go.yaml.in/yaml/v2	https://github.com/yaml/go-yaml	
 go.yaml.in/yaml/v3	https://github.com/yaml/go-yaml	
 golang.org/x/exp/typeparams	https://go.googlesource.com/exp	typeparams
 golang.org/x/mod	https://go.googlesource.com/mod	
@@ -232,7 +239,11 @@ k8s.io/utils	https://github.com/kubernetes/utils
 mvdan.cc/gofumpt	https://github.com/mvdan/gofumpt	
 mvdan.cc/unparam	https://github.com/mvdan/unparam	
 sigs.k8s.io/json	https://github.com/kubernetes-sigs/json	
+sigs.k8s.io/node-feature-discovery	https://github.com/kubernetes-sigs/node-feature-discovery	
+sigs.k8s.io/node-feature-discovery/api/nfd	https://github.com/kubernetes-sigs/node-feature-discovery	api/nfd
+sigs.k8s.io/randfill	https://github.com/kubernetes-sigs/randfill	
 sigs.k8s.io/structured-merge-diff/v4	https://github.com/kubernetes-sigs/structured-merge-diff	
+sigs.k8s.io/structured-merge-diff/v6	https://github.com/kubernetes-sigs/structured-merge-diff	
 sigs.k8s.io/yaml	https://github.com/kubernetes-sigs/yaml	
 tags.cncf.io/container-device-interface	https://github.com/cncf-tags/container-device-interface	
 tags.cncf.io/container-device-interface/specs-go	https://github.com/cncf-tags/container-device-interface	specs-go
